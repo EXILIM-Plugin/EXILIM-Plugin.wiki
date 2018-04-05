@@ -15,16 +15,40 @@ EXILIMプラグインがサポートするプロファイルとAPIの一覧で�
     <td>メソッド</td>
   </tr>
   <tr>
-    <td rowspan=7>MediaStreamRecording Profile</td>
-    <td rowspan=2>Preview API</td>
+    <td rowspan=13>MediaStreamRecording Profile</td>
+    <td>MediaRecorder API</td>
+    <td>GET</td>
+  </tr>
+  <tr>
+    <td rowspan=3>OnPhoto API</td>
     <td>PUT</td>
   </tr>
   <tr>
     <td>DELETE</td>
   </tr>
   <tr>
-    <td>TakePhoto API</td>
-    <td>POST</td>
+    <td>GET</td>
+  </tr>
+  <tr>
+    <td rowspan=2>OnRecordingChange API</td>
+    <td>PUT</td>
+  </tr>
+  <tr>
+    <td>DELETE</td>
+  </tr>
+  <tr>
+    <td rowspan=2>Options API</td>
+    <td>PUT</td>
+  </tr>
+  <tr>
+    <td>GET</td>
+  </tr>
+  <tr>
+    <td rowspan=2>Preview API</td>
+    <td>PUT</td>
+  </tr>
+  <tr>
+    <td>DELETE</td>
   </tr>
   <tr>
     <td>Record API</td>
@@ -35,13 +59,10 @@ EXILIMプラグインがサポートするプロファイルとAPIの一覧で�
     <td>PUT</td>
   </tr>
   <tr>
-    <td rowspan=2>OnRecordingChange API</td>
-    <td>PUT</td>
+    <td>TakePhoto API</td>
+    <td>POST</td>
   </tr>
-  <tr>
-    <td>DELETE</td>
-  </tr>
-
+ 
   <tr>
     <td>Camera Profile</td>
     <td>Zoom API</td>
@@ -73,6 +94,17 @@ EXILIMプラグインがサポートするプロファイルとAPIの一覧で�
   <tr>
     <td>Thumbnail Profile</td>
     <td>Thumbnail API</td>
+    <td>GET</td>
+  </tr>
+  <tr>
+    <td rowspan=3>CameraRegister Profile</td>
+    <td rowspan=3>RegisterIp API</td>
+    <td>PUT</td>
+  </tr>
+  <tr>
+    <td>DELETE</td>
+  </tr>
+  <tr>
     <td>GET</td>
   </tr>
 </table>

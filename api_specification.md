@@ -14,66 +14,80 @@ EXILIMプラグインがサポートするプロファイルとAPIの一覧で�
     <td>API名</td>
     <td>メソッド</td>
     <td>ver.1.0.0</td>
+    <td>ver.1.0.1</td>
   </tr>
   <tr>
     <td rowspan=13>MediaStreamRecording Profile</td>
     <td>MediaRecorder API</td>
     <td>GET</td>
     <td>〇</td>
+    <td>〇</td>
   </tr>
   <tr>
     <td rowspan=3>OnPhoto API</td>
     <td>PUT</td>
     <td>〇</td>
+    <td>〇</td>
   </tr>
   <tr>
     <td>DELETE</td>
     <td>〇</td>
+    <td>〇</td>
   </tr>
   <tr>
     <td>GET</td>
+    <td>〇</td>
     <td>〇</td>
   </tr>
   <tr>
     <td rowspan=2>OnRecordingChange API</td>
     <td>PUT</td>
     <td>〇</td>
+    <td>〇</td>
   </tr>
   <tr>
     <td>DELETE</td>
+    <td>〇</td>
     <td>〇</td>
   </tr>
   <tr>
     <td rowspan=2>Options API</td>
     <td>PUT</td>
     <td>〇</td>
+    <td>〇</td>
   </tr>
   <tr>
     <td>GET</td>
+    <td>〇</td>
     <td>〇</td>
   </tr>
   <tr>
     <td rowspan=2>Preview API</td>
     <td>PUT</td>
     <td>〇</td>
+    <td>〇</td>
   </tr>
   <tr>
     <td>DELETE</td>
+    <td>〇</td>
     <td>〇</td>
   </tr>
   <tr>
     <td>Record API</td>
     <td>POST</td>
     <td>〇</td>
+    <td>〇</td>
   </tr>
   <tr>
     <td>Stop API</td>
     <td>PUT</td>
     <td>〇</td>
+    <td>〇</td>
   </tr>
   <tr>
     <td>TakePhoto API</td>
     <td>POST</td>
+    <td>〇</td>
     <td>〇</td>
   </tr>
  
@@ -82,6 +96,7 @@ EXILIMプラグインがサポートするプロファイルとAPIの一覧で�
     <td>Zoom API</td>
     <td>PUT</td>
     <td>〇</td>
+    <td>〇</td>
   </tr>
 
   <tr>
@@ -89,10 +104,12 @@ EXILIMプラグインがサポートするプロファイルとAPIの一覧で�
     <td>File API</td>
     <td>GET</td>
     <td>〇</td>
+    <td>〇</td>
   </tr>
   <tr>
     <td>List API</td>
     <td>GET</td>
+    <td>〇</td>
     <td>〇</td>
   </tr>
 
@@ -108,11 +125,13 @@ EXILIMプラグインがサポートするプロファイルとAPIの一覧で�
     <td>API名</td>
     <td>メソッド</td>
     <td>ver.1.0.0</td>
+    <td>ver.1.0.1</td>
   </tr>
   <tr>
     <td>Thumbnail Profile</td>
     <td>Thumbnail API</td>
     <td>GET</td>
+    <td>〇</td>
     <td>〇</td>
   </tr>
   <tr>
@@ -120,14 +139,17 @@ EXILIMプラグインがサポートするプロファイルとAPIの一覧で�
     <td rowspan=3>RegisterIp API</td>
     <td>PUT</td>
     <td>〇</td>
+    <td>×</td>
   </tr>
   <tr>
     <td>DELETE</td>
     <td>〇</td>
+    <td>×</td>
   </tr>
   <tr>
     <td>GET</td>
     <td>〇</td>
+    <td>×</td>
   </tr>
 </table>
 

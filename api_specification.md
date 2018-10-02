@@ -139,17 +139,17 @@ EXILIMプラグインがサポートするプロファイルとAPIの一覧で�
     <td rowspan=3>RegisterIp API</td>
     <td>PUT</td>
     <td>〇</td>
-    <td>×</td>
+    <td>〇</td>
   </tr>
   <tr>
     <td>DELETE</td>
     <td>〇</td>
-    <td>×</td>
+    <td>〇</td>
   </tr>
   <tr>
     <td>GET</td>
     <td>〇</td>
-    <td>×</td>
+    <td>〇</td>
   </tr>
 </table>
 
